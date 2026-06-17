@@ -1,12 +1,11 @@
 import React from 'react'
-import Counterapp from './component/Counterapp'
-
+import Router from './components/Router'
 
 
 const App = () => {
   return (
     <>
-      <Counterapp></Counterapp>   
+    <Router></Router>
     </>
   )
 }
